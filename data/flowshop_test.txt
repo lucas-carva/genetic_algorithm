@@ -1,0 +1,53 @@
+Subject: flowshop1.txt
+
+This file contains a set of 31 FSP test instances.
+
+These instances were contributed to OR-Library by
+Dirk C. Mattfeld (email dirk@uni-bremen.de) and 
+Rob J.M. Vaessens (email robv@win.tue.nl).
+ 
+o car1-car8 are from 
+   J. Carlier (1978),
+   Ordonnancements a contraintes disjonctives,
+   R.A.I.R.O. Recherche operationelle/Operations Research 12, 333-351. 
+o hel1-hel2 are from 
+   J. Heller (1960),
+   Some numerical experiments for an MxJ flow shop and its decision-
+   theoretical aspects,
+   Operations Research 8, 178-184.
+o reC01-reC42 are from 
+   C.R. Reeves (1995),
+   A genetic algorithm for flowshop sequencing,
+   Computer Ops Res 22, 5-13.
+   (Only odd-numbered instances are given, since the even-numbered instances 
+   are obtained from the previous instance by just reversing the processing
+   order of each job; the optimal value of each odd-numbered instance and 
+   its even-numbered counterpart is the same.)
+ 
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Each instance consists of a line of description, a line containing the 
+number of jobs and the number of machines, and then one line for each job,
+listing the machine number and processing time for each step of the job. 
+The machines are numbered starting with 0.
+ 
+
+ +++++++++++++++++++++++++++++
+ 
+ instance car1
+ 
+ +++++++++++++++++++++++++++++
+ Carlier 11x5 instance (exemple 1)
+ 11 5
+ 0 375 1  12 2 142 3 245 4 412
+ 0 632 1 452 2 758 3 278 4 398
+ 0  12 1 876 2 124 3 534 4 765
+ 0 460 1 542 2 523 3 120 4 499
+ 0 528 1 101 2 789 3 124 4 999
+ 0 796 1 245 2 632 3 375 4 123
+ 0 532 1 230 2 543 3 896 4 452
+ 0  14 1 124 2 214 3 543 4 785
+ 0 257 1 527 2 753 3 210 4 463
+ 0 896 1 896 2 214 3 258 4 259
+ 0 532 1 302 2 501 3 765 4 988
+ +++++++++++++++++++++++++++++
